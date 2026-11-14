@@ -12,7 +12,7 @@
 
 ## 我的小网站
 
-[blog.171320.xyz](https://blog.171320.xyz)
+[blog.mcag.top](https://blog.mcag.top)
 
 ## 联系我？
 
