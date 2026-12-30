@@ -10,7 +10,7 @@
 
 不善交流，做的通常比说的多
 
-## 我的小网站
+## 我的blog
 
 [blog.mcag.top](https://blog.mcag.top)
 
